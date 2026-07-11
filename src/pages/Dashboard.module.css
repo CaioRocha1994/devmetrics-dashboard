@@ -1,0 +1,189 @@
+.dashboard {
+  min-height: 100vh;
+
+  padding: 58px 24px 72px;
+
+  background:
+    radial-gradient(
+      circle at 10% 0%,
+      rgba(37, 99, 235, 0.13),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 90% 8%,
+      rgba(147, 197, 253, 0.24),
+      transparent 28%
+    ),
+    linear-gradient(
+      180deg,
+      #ffffff 0%,
+      #f4f8fc 32%,
+      #f4f8fc 100%
+    );
+}
+
+.hero,
+.content {
+  width: min(1280px, 100%);
+  margin: 0 auto;
+}
+
+.hero {
+  max-width: 920px;
+
+  margin-bottom: 48px;
+
+  text-align: center;
+}
+
+.eyebrow {
+  display: inline-flex;
+
+  margin-bottom: 18px;
+  padding: 7px 13px;
+
+  border: 1px solid #bfdbfe;
+  border-radius: 999px;
+
+  background:
+    rgba(239, 246, 255, 0.82);
+
+  color: var(--primary);
+
+  font-size: 0.74rem;
+  font-weight: 900;
+
+  letter-spacing: 0.12em;
+
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  color: var(--text);
+
+  font-size:
+    clamp(2.25rem, 6vw, 4.75rem);
+
+  line-height: 1.04;
+  letter-spacing: -0.045em;
+}
+
+.hero h1 span {
+  color: var(--primary);
+}
+
+.hero > p {
+  max-width: 720px;
+
+  margin: 22px auto 0;
+
+  color: var(--text-secondary);
+
+  font-size:
+    clamp(0.95rem, 2vw, 1.08rem);
+
+  line-height: 1.75;
+}
+
+.searchPanel {
+  margin-top: 32px;
+  padding: 18px;
+
+  border:
+    1px solid
+    rgba(219, 229, 240, 0.92);
+
+  border-radius: 20px;
+
+  background:
+    rgba(255, 255, 255, 0.82);
+
+  text-align: left;
+
+  box-shadow:
+    0 24px 70px
+    rgba(37, 99, 235, 0.12);
+
+  backdrop-filter: blur(14px);
+}
+
+.dashboardContent {
+  display: grid;
+  gap: 28px;
+}
+
+.sectionHeading {
+  display: flex;
+
+  margin-bottom: 16px;
+
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 18px;
+}
+
+.sectionHeading span {
+  display: block;
+
+  margin-bottom: 4px;
+
+  color: var(--primary);
+
+  font-size: 0.7rem;
+  font-weight: 900;
+
+  letter-spacing: 0.1em;
+
+  text-transform: uppercase;
+}
+
+.sectionHeading h2 {
+  font-size:
+    clamp(1.25rem, 3vw, 1.7rem);
+}
+
+.sectionHeading > strong {
+  color: var(--text-secondary);
+
+  font-size: 0.8rem;
+}
+
+.chartGrid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 18px;
+}
+
+.repositoryList {
+  margin-top: 18px;
+}
+
+@media (max-width: 880px) {
+  .chartGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .dashboard {
+    padding:
+      40px 16px 56px;
+  }
+
+  .hero {
+    margin-bottom: 36px;
+  }
+
+  .searchPanel {
+    padding: 14px;
+    border-radius: 17px;
+  }
+
+  .sectionHeading {
+    align-items: flex-start;
+  }
+}

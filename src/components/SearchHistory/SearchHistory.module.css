@@ -1,0 +1,65 @@
+.history {
+  display: flex;
+
+  margin-top: 16px;
+
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.label {
+  display: inline-flex;
+
+  align-items: center;
+  gap: 6px;
+
+  color: var(--text-secondary);
+
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.items {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.historyButton {
+  padding: 7px 11px;
+
+  border: 1px solid #bfdbfe;
+  border-radius: 999px;
+
+  background: var(--primary-soft);
+  color: var(--primary-dark);
+
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.historyButton:hover {
+  border-color: #60a5fa;
+  background: var(--primary-light);
+}
+
+.clearButton {
+  display: grid;
+
+  width: 32px;
+  height: 32px;
+
+  place-items: center;
+
+  border: 0;
+  border-radius: 9px;
+
+  background: transparent;
+  color: var(--text-secondary);
+}
+
+.clearButton:hover {
+  background: #fee2e2;
+  color: var(--danger);
+}
