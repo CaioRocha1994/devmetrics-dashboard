@@ -24,7 +24,7 @@ export function RepositoryFilters({
     <div className={styles.filters}>
       <label className={styles.searchField}>
         <FiSearch aria-hidden="true" />
-
+        <br/>
         <input
           type="search"
           value={filters.search}
